@@ -1,43 +1,39 @@
-# Astro Starter Kit: Minimal
+# Felicitación navideña con Astro y React
 
-```sh
-npm create astro@latest -- --template minimal
+Página web de felicitación navideña hecha con Astro y React. Muestra una tarjeta con un mensaje de felicitación, un árbol de Navidad con luces que se pueden encender y apagar y una lista de deseos para el próximo año. El diseño se adapta a móvil y ordenador.
+
+## Componentes
+
+Componentes de Astro:
+
+- Cabecera.astro: título y subtítulo de la página.
+- TarjetaFelicitacion.astro: tarjeta con el mensaje. Recibe por props titulo, mensaje y firma.
+- Deseos.astro: lista de deseos para el próximo año.
+- Pie.astro: pie de página. Recibe por props el año.
+
+Componente de React:
+
+- ArbolLuces.jsx: árbol con luces. Usa useState para encenderlas y apagarlas y se activa con la directiva client:load.
+
+## Estructura
+
+```
+src/
+  components/
+  layouts/
+  pages/
+  styles/
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Ejecutar el proyecto
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+```
+npm install
+npm run dev
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+Después abrir http://localhost:4321 en el navegador.
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+## Autor
 
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Alejandro Alonso Cubillo

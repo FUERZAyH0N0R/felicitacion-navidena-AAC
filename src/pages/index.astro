@@ -1,16 +1,21 @@
 ---
+import Layout from "../layouts/Layout.astro";
+import Cabecera from "../components/Cabecera.astro";
+import TarjetaFelicitacion from "../components/TarjetaFelicitacion.astro";
+import Deseos from "../components/Deseos.astro";
+import Pie from "../components/Pie.astro";
+import ArbolLuces from "../components/ArbolLuces.jsx";
 ---
-
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout titulo="Felicitación navideña">
+  <Cabecera />
+  <main>
+    <TarjetaFelicitacion
+      titulo="Feliz Navidad"
+      mensaje="Que estas fiestas te traigan alegría, descanso y mucha ilusión para el año que viene."
+      firma="Alejandro"
+    />
+    <ArbolLuces client:load />
+    <Deseos />
+  </main>
+  <Pie anio={2027} />
+</Layout>
